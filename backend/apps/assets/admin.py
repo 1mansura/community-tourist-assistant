@@ -1,5 +1,6 @@
 from django.contrib import admin
-from .models import Category, Asset, AssetImage
+
+from .models import Asset, AssetImage, Category
 
 
 class AssetImageInline(admin.TabularInline):

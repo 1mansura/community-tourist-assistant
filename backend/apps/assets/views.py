@@ -1,20 +1,19 @@
-from rest_framework import viewsets, permissions, status, filters
+from django.db.models import F, Q
+from django_filters.rest_framework import DjangoFilterBackend
+from rest_framework import filters, permissions, status, viewsets
 from rest_framework.decorators import action
 from rest_framework.response import Response
-from django.db.models import F
-from django.db.models import Q
-from django_filters.rest_framework import DjangoFilterBackend
 
-from .models import Category, Asset
-from .serializers import (
-    CategorySerializer,
-    AssetListSerializer,
-    AssetDetailSerializer,
-    AssetCreateSerializer,
-    AssetMySubmissionSerializer,
-)
 from .filters import AssetFilter
+from .models import Asset, Category
 from .permissions import IsSubmitterOrReadOnly
+from .serializers import (
+    AssetCreateSerializer,
+    AssetDetailSerializer,
+    AssetListSerializer,
+    AssetMySubmissionSerializer,
+    CategorySerializer,
+)
 
 
 class CategoryViewSet(viewsets.ReadOnlyModelViewSet):

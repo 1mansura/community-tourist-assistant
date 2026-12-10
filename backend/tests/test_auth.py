@@ -5,6 +5,7 @@ Overlaps slightly with ``test_users.py`` but adds ``AuditLog``-driven ban copy t
 """
 import pytest
 from rest_framework import status
+
 from apps.moderation.models import AuditLog
 
 

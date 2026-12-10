@@ -5,10 +5,8 @@ for JWT + profile flows used by the SPA).
 Keeps registration/login/profile and leaderboard privacy rules explicit.
 """
 import pytest
-from rest_framework import status
-
 from django.contrib.auth import get_user_model
-
+from rest_framework import status
 
 User = get_user_model()
 

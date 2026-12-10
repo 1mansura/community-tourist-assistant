@@ -3,9 +3,9 @@ DRF serializers for registration, profile read/update, badges, and leaderboard r
 
 JWT login uses SimpleJWT's default pair serializer (``USERNAME_FIELD`` is ``email``).
 """
-from rest_framework import serializers
 from django.contrib.auth import get_user_model
 from django.contrib.auth.password_validation import validate_password
+from rest_framework import serializers
 
 User = get_user_model()
 

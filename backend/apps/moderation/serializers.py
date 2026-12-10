@@ -1,7 +1,9 @@
 from rest_framework import serializers
+
 from apps.assets.serializers import AssetImageSerializer
 from apps.users.models import User
-from .models import ModerationAction, Report, AuditLog
+
+from .models import AuditLog, ModerationAction, Report
 
 
 class ModerationActionSerializer(serializers.ModelSerializer):

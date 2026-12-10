@@ -1,6 +1,6 @@
 from django.urls import path
 
-from .views import PlatformStatsView, AdminAnalyticsView
+from .views import AdminAnalyticsView, PlatformStatsView
 
 urlpatterns = [
     path('stats/', PlatformStatsView.as_view(), name='platform-stats'),

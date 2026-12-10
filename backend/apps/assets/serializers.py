@@ -1,5 +1,6 @@
 from rest_framework import serializers
-from .models import Category, Asset, AssetImage
+
+from .models import Asset, AssetImage, Category
 
 
 class CategorySerializer(serializers.ModelSerializer):
@@ -95,8 +96,9 @@ class AssetCreateSerializer(serializers.ModelSerializer):
         read_only_fields = ['id', 'slug']
     
     def create(self, validated_data):
-        from django.utils.text import slugify
         import uuid
+
+        from django.utils.text import slugify
         
         title = validated_data['title']
         base_slug = slugify(title)

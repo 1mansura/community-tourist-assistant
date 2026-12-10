@@ -1,5 +1,6 @@
 from django.contrib import admin
-from .models import DailyStats, CategoryStats
+
+from .models import CategoryStats, DailyStats
 
 
 @admin.register(DailyStats)

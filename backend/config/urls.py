@@ -2,9 +2,9 @@
 URL configuration for Community Tourist Assistant.
 """
 from django.contrib import admin
-from django.http import JsonResponse
-from django.urls import path, include, re_path
 from django.db import connection
+from django.http import JsonResponse
+from django.urls import include, path, re_path
 from drf_spectacular.views import SpectacularAPIView, SpectacularSwaggerView
 
 from apps.assets.views_media import serve_media

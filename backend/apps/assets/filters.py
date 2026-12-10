@@ -5,6 +5,7 @@ Query filters for the public asset list and the ``nearby`` custom action.
 query coordinates are cast to float for consistent numeric types in annotations.
 """
 import django_filters
+
 from .models import Asset
 
 

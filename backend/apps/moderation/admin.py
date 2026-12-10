@@ -1,5 +1,6 @@
 from django.contrib import admin
-from .models import ModerationAction, Report, AuditLog
+
+from .models import AuditLog, ModerationAction, Report
 
 
 @admin.register(ModerationAction)

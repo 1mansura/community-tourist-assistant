@@ -15,19 +15,18 @@ import hashlib
 import ssl
 import urllib.request
 from datetime import timedelta
-from django.core.management.base import BaseCommand
+
 from django.core.files.base import ContentFile
+from django.core.management.base import BaseCommand
 from django.db import transaction
+from django.db.models import Avg
 from django.utils import timezone
 
-from django.db.models import Avg
-
-from apps.users.models import User
-from apps.users.badges import check_and_award_badges
 from apps.assets.models import Asset, AssetImage, Category
-from apps.reviews.models import Review
 from apps.moderation.models import ModerationAction, Report
-
+from apps.reviews.models import Review
+from apps.users.badges import check_and_award_badges
+from apps.users.models import User
 
 DEMO_USERS = [
     {
